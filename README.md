@@ -1,6 +1,6 @@
 # Scott Renny
 
-I’m looking for an entry-level cybersecurity or SOC role. In my homelab, I maintain Linux and Windows systems, build security monitoring, and write down what I tested and what still needs work.
+I’m looking for IT support and junior roles in systems administration, cybersecurity, SOC analysis, and cloud operations. I’m also open to junior infrastructure and security engineering roles. In my homelab, I maintain Linux and Windows systems, build security monitoring, and write down what I tested and what still needs work.
 
 [Portfolio](https://scott-renny.github.io/) · [Engineering journal](https://scott-renny.github.io/journal/) · [Résumé](https://scott-renny.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/scottrenny)
 
