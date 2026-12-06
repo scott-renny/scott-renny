@@ -24,6 +24,14 @@
   <a href="https://www.linkedin.com/in/scottrenny"><strong>LinkedIn</strong></a>
 </p>
 
+## GitHub activity and project highlights
+
+![2026 GitHub contributions by month. Jan–Apr: 0 each. May: 10. Jun: 93. Jul: 174. Aug: 371. Sep: 400. Oct: 150. Nov: 14. Dec 1–6: 31. Total: 1,243.](assets/darkstar-activity.svg)
+
+- **Systems administration.** Patched and rebooted Atlas v1, then verified all 21 expected containers were running. [Maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
+- **Security operations.** Built an Active Directory lab and tested delegated workstation administration. [Identity lab record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services)
+- **Linux infrastructure.** Installed Linux Mint with disk encryption and verified the QEMU/KVM connection. [Workstation build journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html)
+
 ---
 
 ## About me
