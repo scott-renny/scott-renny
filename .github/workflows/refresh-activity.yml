@@ -1,0 +1,26 @@
+name: Refresh contribution chart
+on:
+  schedule:
+    - cron: '23 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: contribution-chart
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh from public GitHub calendar
+        run: python3 scripts/refresh_activity.py
+      - name: Commit verified chart
+        run: |
+          git diff --quiet -- assets/darkstar-activity.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/darkstar-activity.svg
+          git commit -m "Refresh public contribution chart"
+          git push
