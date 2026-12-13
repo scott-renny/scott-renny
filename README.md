@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Infrastructure · Cybersecurity · Cloud Operations</strong></p>
 
-<p align="center">I’m looking for IT support and junior roles in systems administration, cybersecurity, SOC analysis, and cloud operations. I’m also open to junior infrastructure and security engineering roles.</p>
+<p align="center">My background in operations informs my hands-on work in systems administration, cybersecurity, cloud and infrastructure engineering.</p>
 
 <p align="center">
   <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
@@ -24,9 +24,7 @@
   <a href="https://www.linkedin.com/in/scottrenny"><strong>LinkedIn</strong></a>
 </p>
 
-## GitHub activity and project highlights
-
-![2026 GitHub contributions by month. Jan–Apr: 0 each. May: 10. Jun: 93. Jul: 174. Aug: 371. Sep: 400. Oct: 150. Nov: 14. Dec 1–6: 31. Total: 1,243.](assets/darkstar-activity.svg)
+## Selected engineering evidence
 
 - **Systems administration.** Patched and rebooted Atlas v1, then verified all 21 expected containers were running. [Maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
 - **Security operations.** Built an Active Directory lab and tested delegated workstation administration. [Identity lab record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services)
@@ -70,8 +68,8 @@ I use Docker Compose and Jellyfin to run a self-hosted media stack. The project 
 |---|---|---|
 | [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired program; historical evidence spanning infrastructure, endpoints, telemetry, recovery, identity and governance | Wazuh · Active Directory · Zeek · Docker · Linux · Windows |
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
-| [COC USB #1 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
-| [COC USB #2 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
+| [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
+| [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
 | [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
 | [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series, authenticated help desk and local AWS/Azure/GCP/OCI storage lifecycle tests | AWS · Cognito · Lambda · DynamoDB · SNS |
