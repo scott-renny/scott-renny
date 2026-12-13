@@ -2,59 +2,34 @@
 
 **Infrastructure · Cybersecurity · Cloud Engineering · Automation**
 
-I approach technical work the same way I approach operations: understand the problem, establish a baseline, make controlled changes and verify the outcome. My background in operations at Amazon informs how I troubleshoot, document decisions and improve processes.
+I work in operations at Amazon and build and maintain Linux and Windows systems in my own environment. My projects document the decisions, troubleshooting and tests behind the work.
 
-[Portfolio](https://scott-renny.github.io/) · [Engineering journal](https://scott-renny.github.io/journal/) · [Résumé](https://scott-renny.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/scottrenny)
+[Portfolio](https://scott-renny.github.io/) · [Journal](https://scott-renny.github.io/journal/) · [Résumé](https://scott-renny.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/scottrenny)
 
-[![DARKSTAR engineering portfolio](https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png)](https://scott-renny.github.io/)
+[![DARKSTAR portfolio artwork](https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png)](https://scott-renny.github.io/)
 
-## DARKSTAR-LABS
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=flat-square)](https://scott-renny.github.io/certifications/) [![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900?style=flat-square)](https://scott-renny.github.io/certifications/) [![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square)](https://scott-renny.github.io/certifications/)
 
-[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my personal engineering and research program. DARKSTAR SYSTEMS is the infrastructure I build and maintain; DARKSTAR-GRC provides governance, risk and recovery oversight.
+## [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs)
 
-I document failures alongside successes, distinguish planned capabilities from tested results, and prefer simple, maintainable solutions. These are personal engineering projects, not claims of enterprise production experience.
+My engineering program covers infrastructure, security, cloud and automation. DARKSTAR SYSTEMS is the underlying environment; DARKSTAR-GRC maintains its governance and recovery records.
 
-## Selected engineering work
+## Featured projects
 
-| Project | Evidence and scope |
-|---|---|
-| [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Encrypted Linux workstation; restricted SSH, hardware stress tests, VM networking and local cloud commissioning verified. Final acceptance open. |
-| [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Live AWS exercises and authenticated serverless help desk; local AWS, Azure, GCP and OCI storage lifecycle and persistence tests. |
-| [Project Hermes](https://github.com/scott-renny/project-hermes) | Windows provisioning and recovery framework; recorded v1.0.1 release with 381 passing automated tests. |
-| [DARKSTAR-USB-01](https://github.com/scott-renny/darkstar-usb-01) | Offline IT diagnostics, guided PowerShell workflows and recovery documentation; physical acceptance continues. |
-| [DARKSTAR-USB-02](https://github.com/scott-renny/darkstar-usb-02) | DFIR workflows, case logging and evidence handoff; 128 recorded local tests, scoped runtime acceptance. |
-| [AI Job Search Automation](https://github.com/scott-renny/ai-job-search-automation-platform) | Public case study of grounded drafting, deterministic eligibility checks and human review. |
+<table><tr><td width="50%" valign="top"><a href="https://github.com/scott-renny/darkstar-main-01"><img src="https://scott-renny.github.io/assets/images/workstation.png" width="100%" alt="DARKSTAR-MAIN-01 project illustration"></a><h3><a href="https://github.com/scott-renny/darkstar-main-01">DARKSTAR-MAIN-01</a></h3><p>Linux workstation: disk encryption, restricted SSH, hardware testing and virtualization. Commissioning remains open.</p></td><td width="50%" valign="top"><a href="https://github.com/scott-renny/cloud-engineering-portfolio"><img src="https://scott-renny.github.io/assets/images/cloud.png" width="100%" alt="Cloud Engineering project illustration"></a><h3><a href="https://github.com/scott-renny/cloud-engineering-portfolio">Cloud Engineering</a></h3><p>AWS serverless help desk and local AWS, Azure, GCP and OCI storage tests.</p></td></tr><tr><td width="50%" valign="top"><a href="https://github.com/scott-renny/darkstar-usb-01"><img src="https://scott-renny.github.io/assets/images/usb1.png" width="100%" alt="DARKSTAR-USB-01 project illustration"></a><h3><a href="https://github.com/scott-renny/darkstar-usb-01">DARKSTAR-USB-01</a></h3><p>Offline Windows diagnostics and recovery workflows.</p></td><td width="50%" valign="top"><a href="https://github.com/scott-renny/darkstar-usb-02"><img src="https://scott-renny.github.io/assets/images/usb2.png" width="100%" alt="DARKSTAR-USB-02 project illustration"></a><h3><a href="https://github.com/scott-renny/darkstar-usb-02">DARKSTAR-USB-02</a></h3><p>DFIR playbooks, case logging and evidence handoff.</p></td></tr></table>
 
-## Technical capabilities
+- [Project Hermes](https://github.com/scott-renny/project-hermes) — Windows provisioning, maintenance and recovery; 381 automated tests recorded for v1.0.1.
+- [AI Job Search Automation](https://github.com/scott-renny/ai-job-search-automation-platform) — eligibility checks, application drafting and human review.
+- [Project Hestia](https://github.com/scott-renny/project-hestia) — self-hosted media services and Docker Compose operations.
 
-| Discipline | Documented experience |
-|---|---|
-| Systems administration | Linux, Windows, Docker Compose, QEMU/KVM, patching and troubleshooting |
-| Security operations | Wazuh, endpoint telemetry, alert analysis, MITRE ATT&CK context |
-| Identity and network security | Active Directory, delegated administration, SSH, private access, DNS policy and firewall controls |
-| Cloud engineering | AWS Cognito, Lambda, DynamoDB, SNS; local multi-cloud emulation |
-| Automation | PowerShell, Python, Bash, REST APIs, systemd and GitHub workflows |
-| Recovery and governance | Restic, rsync, restore validation, change records, risk assessment and evidence handling |
-
-## Current engineering journal
+## Engineering journal
 
 - [Building a multi-cloud lab without running up a cloud bill](https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html)
 - [DARKSTAR-MAIN-01: beyond the build](https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html)
 - [Maintaining DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
 
-## Credentials
+## Earlier work
 
-- CompTIA Security+
-- AWS Certified AI Practitioner
-- AWS Certified Cloud Practitioner
-- Correlation One Information Security Analyst program — completed with honors
+The [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its identity, monitoring and infrastructure labs remain available. The [legacy project index](https://github.com/scott-renny/legacy-project-archive) covers my earlier SOC, networking, DNS and backup work.
 
-[View credentials](https://scott-renny.github.io/certifications/)
-
-## Additional projects and historical evidence
-
-[Atlas](https://github.com/scott-renny/project-atlas) · [Hestia](https://github.com/scott-renny/project-hestia) · [Daedalus](https://github.com/scott-renny/project-daedalus) · [NET-WATCH](https://github.com/scott-renny/netwatch) · [DARKSTAR-ARES (planned)](https://github.com/scott-renny/darkstar-ares) · [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
-
-The original [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its historical identity, monitoring and infrastructure records remain available alongside my [earlier engineering projects](https://github.com/scott-renny/legacy-project-archive).
-
-[Browse all public repositories](https://github.com/scott-renny?tab=repositories)
+[All repositories](https://github.com/scott-renny?tab=repositories) · [Credentials and education](https://scott-renny.github.io/certifications/)
