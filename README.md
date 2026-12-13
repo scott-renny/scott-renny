@@ -98,9 +98,9 @@ Evidence includes historical validated exercises and current engineering work; i
 
 ## GitHub activity
 
-*Historical contribution snapshot as of December 6, 2026.*
+*Public GitHub contribution calendar. The chart shows the last successful data date; daily refresh is configured.*
 
-![2026 GitHub contributions through December 6: 1,243 total.](assets/darkstar-activity.svg)
+[![GitHub contribution chart — last verified snapshot date shown in chart](assets/darkstar-activity.svg)](https://github.com/scott-renny?tab=overview)
 
 ### More projects and lab notes
 
