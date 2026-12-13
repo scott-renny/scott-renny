@@ -19,6 +19,8 @@
 
 <p align="center">
   <a href="https://scott-renny.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://scott-renny.github.io/dashboard/"><strong>Engineering Dashboard</strong></a> ·
+  <a href="https://scott-renny.github.io/governance/"><strong>Governance</strong></a> ·
   <a href="https://scott-renny.github.io/journal/"><strong>Engineering Journal</strong></a> ·
   <a href="https://scott-renny.github.io/resume/"><strong>Résumé</strong></a> ·
   <a href="https://www.linkedin.com/in/scottrenny"><strong>LinkedIn</strong></a>
@@ -41,10 +43,12 @@ I completed Correlation One’s Information Security Analyst program with honors
 | Current initiative | Progress |
 |---|---|
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux Mint workstation; encrypted storage, restricted SSH and virtualization verified. Commissioning remains open. |
-| [Multi-cloud engineering lab](https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
+| [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
-| DARKSTAR-GRC | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
+| [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
 | DARKSTAR-HOST-01 | Planned consolidated household media and private-cloud host. |
+| [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application in development. |
+| [NET-WATCH](https://github.com/scott-renny/netwatch) | Modernization and redeployment planned; replacement name pending. |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned isolated two-host Proxmox security lab; deployment deferred until training and Network+ are complete. |
 
 The original [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its validated identity lab, monitoring, infrastructure and recovery records remain available.
@@ -66,9 +70,9 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
 | [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
-| [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
+| [NET-WATCH](https://github.com/scott-renny/netwatch) | Historical device discovery and profile-based DNS access schedules; modernization required before redeployment | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
-| [Cloud Engineering Portfolio](https://github.com/scott-renny/darkstar-clouds) | AWS serverless help desk and local multi-cloud emulator validation | AWS · Cognito · Lambda · DynamoDB · SNS |
+| [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | AWS serverless help desk and local multi-cloud emulator validation | AWS · Azure · GCP · OCI · Floci |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure; custom movie, series and TV viewing application in development | Linux · Docker Compose · Jellyfin · REST APIs |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned two-host isolated Proxmox cyber range; deployment deferred until training and Network+ are complete | Virtualization · Kali · Active Directory · Wazuh |
@@ -77,13 +81,15 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 
 ## Portfolio snapshot
 
+Evidence includes historical validated exercises and current engineering work; it is not a live service inventory or a claim of current control effectiveness.
+
 | Area | Current evidence |
 |---|---|
 | Cloud engineering | Local AWS, Azure, GCP and OCI storage validation; Cognito-authenticated serverless ticket intake, scoped workload permissions, DynamoDB persistence, SNS email, EC2 IMDSv2 and teardown validation |
 | Security operations | Wazuh endpoint monitoring, alert analysis, Sysmon telemetry, MITRE ATT&CK context, malware remediation |
 | Identity security | Windows Server 2025 AD DS/DNS, OU/group design, AGDLP-style privilege assignment, separate daily/admin/Tier-0 identities, Protected Users, gMSA and advanced audit policy |
 | Infrastructure security | Hardened Ubuntu Server, Windows endpoint baselines, Docker segmentation, private HTTPS administration |
-| Network security | Tailscale/private access, Pi-hole DNS policy, UFW, device discovery, network metadata, access-control design |
+| Network security | Tailscale/private access (NetBird migration planned), historical Pi-hole DNS policy, UFW, device discovery and access-control design |
 | Observability | Zeek, Prometheus, Grafana, Graylog, centralized Windows and Linux telemetry |
 | Recovery engineering | rsync and Restic backup workflows, encrypted retention, integrity checks, and a Nextcloud database restore test |
 | Automation | Python, PowerShell, Bash, systemd, scheduled jobs, REST APIs, GitHub workflows |
