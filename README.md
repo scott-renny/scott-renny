@@ -48,7 +48,7 @@ In my homelab, I maintain Linux and Windows systems, set up security monitoring,
 
 ## Flagship program
 
-### [DARKSTAR-LABS](https://scott-renny.github.io/)
+### [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs)
 
 My hands-on engineering program succeeds the original COC. DARKSTAR SYSTEMS is the infrastructure; DARKSTAR-GRC provides governance. The [original COC records](https://github.com/scott-renny/cyber-operations-center-engineering-program) remain historical evidence.
 
