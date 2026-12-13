@@ -70,14 +70,14 @@ I use Docker Compose and Jellyfin to run a self-hosted media stack. The project 
 |---|---|---|
 | [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired program; historical evidence spanning infrastructure, endpoints, telemetry, recovery, identity and governance | Wazuh · Active Directory · Zeek · Docker · Linux · Windows |
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
-| [COC USB #1 Technician Toolkit](https://github.com/scott-renny/coc-usb-technician-toolkit) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
-| [COC USB #2 DFIR Toolkit](https://github.com/scott-renny/coc-usb-dfir-toolkit) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
+| [COC USB #1 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
+| [COC USB #2 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
 | [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
 | [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series, authenticated help desk and local AWS/Azure/GCP/OCI storage lifecycle tests | AWS · Cognito · Lambda · DynamoDB · SNS |
 | [Project Hestia](https://github.com/scott-renny/project-hestia) | Released v1.0 self-hosted media stack covering requests, library automation, subtitles, and playback | Linux · Docker Compose · Jellyfin · REST APIs |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
-| [Project Ares](https://github.com/scott-renny/project_ares) | Planned independent Proxmox hosts for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
+| [Project Ares](https://github.com/scott-renny/darkstar-ares) | Planned independent Proxmox hosts for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
 | [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
 | [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
 
@@ -99,7 +99,7 @@ I use Docker Compose and Jellyfin to run a self-hosted media stack. The project 
 ### More projects and lab notes
 
 - **Infrastructure:** [Project Atlas](https://github.com/scott-renny/project-atlas), [Pi-hole DNS Infrastructure](https://github.com/scott-renny/pihole-dns-infrastructure), [Home Lab Network Security](https://github.com/scott-renny/home-lab-network-security), [Backup Lab](https://github.com/scott-renny/backup-lab)
-- **Security labs:** [Project Ares](https://github.com/scott-renny/project_ares), [Project Apollo](https://github.com/scott-renny/project-apollo), [HomeSOC](https://github.com/scott-renny/homesoc), [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
+- **Security labs:** [Project Ares](https://github.com/scott-renny/darkstar-ares), [Project Apollo](https://github.com/scott-renny/project-apollo), [HomeSOC](https://github.com/scott-renny/homesoc), [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
 - **Automation and earlier work:** [Project Daedalus](https://github.com/scott-renny/project-daedalus), [Legacy Project Archive](https://github.com/scott-renny/legacy-project-archive)
 
 [Browse all repositories](https://github.com/scott-renny?tab=repositories)
