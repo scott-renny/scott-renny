@@ -69,7 +69,7 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 | [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
 | [Cloud Engineering Portfolio](https://github.com/scott-renny/darkstar-clouds) | AWS serverless help desk and local multi-cloud emulator validation | AWS · Cognito · Lambda · DynamoDB · SNS |
-| [Project Hestia](https://github.com/scott-renny/project-hestia) | Released v1.0 self-hosted media stack covering requests, library automation, subtitles, and playback | Linux · Docker Compose · Jellyfin · REST APIs |
+| [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure; custom movie, series and TV viewing application in development | Linux · Docker Compose · Jellyfin · REST APIs |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned two-host isolated Proxmox cyber range; deployment deferred until training and Network+ are complete | Virtualization · Kali · Active Directory · Wazuh |
 | [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
