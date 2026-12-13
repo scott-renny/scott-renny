@@ -43,7 +43,7 @@ In my homelab, I maintain Linux and Windows systems, set up security monitoring,
 ## Current work
 
 - **Active Directory lab.** In [Phase 10 of my Cyber Operations Center project](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services), I set up a Windows Server 2025 domain and a Windows 11 client. I tested delegated workstation administration, separated everyday and admin accounts, and saved clean snapshots after configuring advanced auditing. I still need to validate telemetry and run the detection exercises.
-- **Linux Mint workstation.** I built [DARKSTAR-MAIN-01 (Project Cerberus)](https://github.com/scott-renny/project-cerberus-build) and installed Linux Mint with disk encryption. I verified the QEMU/KVM connection and created a Timeshift snapshot. Stability testing, restore testing, and the Windows migration are still ahead. [Read the commissioning journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html).
+- **Linux Mint workstation.** I built [DARKSTAR-MAIN-01 (Project Cerberus)](https://github.com/scott-renny/darkstar-main-01) and installed Linux Mint with disk encryption. I verified the QEMU/KVM connection and created a Timeshift snapshot. Stability testing, restore testing, and the Windows migration are still ahead. [Read the commissioning journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html).
 - **Atlas v1 maintenance.** After patching and rebooting the Ubuntu server, I checked that the expected containers came back, tested DNS, and verified the storage mount guard. I’m planning to move the services and data to a new system. [Read the laptop and Atlas maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html).
 
 ## Flagship program
@@ -76,7 +76,7 @@ I use Docker Compose and Jellyfin to run a self-hosted media stack. The project 
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
 | [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series and Family IT Help Desk v0.2 authenticated ticket management | AWS · Cognito · Lambda · DynamoDB · SNS |
 | [Project Hestia](https://github.com/scott-renny/project-hestia) | Released v1.0 self-hosted media stack covering requests, library automation, subtitles, and playback | Linux · Docker Compose · Jellyfin · REST APIs |
-| [Project Cerberus](https://github.com/scott-renny/project-cerberus-build) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
+| [Project Cerberus](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
 | [Project Ares](https://github.com/scott-renny/project_ares) | Virtual cyber-range design for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
 | [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
 | [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
