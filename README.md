@@ -12,8 +12,8 @@
   <a href="https://scott-renny.github.io/certifications/"><img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=flat-square"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
-  <a href="https://github.com/scott-renny/cyber-operations-center-engineering-program"><img alt="COC Phase 10 in progress" src="https://img.shields.io/badge/COC-Phase%2010%20In%20Progress-F0AD4E?style=flat-square"></a>
-  <img alt="Current milestone Active Directory identity lab" src="https://img.shields.io/badge/Current-Active%20Directory%20Identity%20Lab-0078D4?style=flat-square">
+  <a href="https://scott-renny.github.io/"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR--LABS-Engineering-8a4b20?style=flat-square"></a>
+  <img alt="Current milestone multi-cloud lab" src="https://img.shields.io/badge/Current-Multi--Cloud%20Lab-0078D4?style=flat-square">
   <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
@@ -42,15 +42,15 @@ In my homelab, I maintain Linux and Windows systems, set up security monitoring,
 
 ## Current work
 
-- **Active Directory lab.** In [Phase 10 of my Cyber Operations Center project](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services), I set up a Windows Server 2025 domain and a Windows 11 client. I tested delegated workstation administration, separated everyday and admin accounts, and saved clean snapshots after configuring advanced auditing. I still need to validate telemetry and run the detection exercises.
-- **Linux Mint workstation.** I built [DARKSTAR-MAIN-01 (Project Cerberus)](https://github.com/scott-renny/darkstar-main-01) and installed Linux Mint with disk encryption. I verified the QEMU/KVM connection and created a Timeshift snapshot. Stability testing, restore testing, and the Windows migration are still ahead. [Read the commissioning journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html).
+- **Historical Active Directory lab.** In [Phase 10 of my Cyber Operations Center project](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services), I set up a Windows Server 2025 domain and a Windows 11 client. I tested delegated workstation administration, separated everyday and admin accounts, and saved clean snapshots after configuring advanced auditing. Telemetry and detection exercises were not completed in that phase.
+- **Linux Mint workstation.** I built [DARKSTAR-MAIN-01 (Project Cerberus)](https://github.com/scott-renny/darkstar-main-01) and installed Linux Mint with disk encryption. I verified the QEMU/KVM connection and created a Timeshift snapshot. Short hardware tests, live VM networking and Floci commissioning passed; extended uptime, independent restore and final acceptance remain open. [Read the commissioning journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html).
 - **Atlas v1 maintenance.** After patching and rebooting the Ubuntu server, I checked that the expected containers came back, tested DNS, and verified the storage mount guard. I’m planning to move the services and data to a new system. [Read the laptop and Atlas maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html).
 
 ## Flagship program
 
-### [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program)
+### [DARKSTAR-LABS](https://scott-renny.github.io/)
 
-I use the COC to learn how to run and secure a small infrastructure environment. The project records cover Ubuntu hardening, Docker, private remote access, Wazuh monitoring, and a Nextcloud database restore test. Phase 10 is focused on identity and detection in an isolated Windows lab.
+My hands-on engineering program succeeds the original COC. DARKSTAR SYSTEMS is the infrastructure; DARKSTAR-GRC provides governance. The [original COC records](https://github.com/scott-renny/cyber-operations-center-engineering-program) remain historical evidence.
 
 ## AI Job Search Automation Platform
 
@@ -68,16 +68,16 @@ I use Docker Compose and Jellyfin to run a self-hosted media stack. The project 
 
 | Repository | What it demonstrates | Core technologies |
 |---|---|---|
-| [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Phased security-operations program spanning infrastructure, endpoints, telemetry, recovery, identity and governance | Wazuh · Active Directory · Zeek · Docker · Linux · Windows |
+| [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired program; historical evidence spanning infrastructure, endpoints, telemetry, recovery, identity and governance | Wazuh · Active Directory · Zeek · Docker · Linux · Windows |
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
 | [COC USB #1 Technician Toolkit](https://github.com/scott-renny/coc-usb-technician-toolkit) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [COC USB #2 DFIR Toolkit](https://github.com/scott-renny/coc-usb-dfir-toolkit) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
 | [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
-| [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series and Family IT Help Desk v0.2 authenticated ticket management | AWS · Cognito · Lambda · DynamoDB · SNS |
+| [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series, authenticated help desk and local AWS/Azure/GCP/OCI storage lifecycle tests | AWS · Cognito · Lambda · DynamoDB · SNS |
 | [Project Hestia](https://github.com/scott-renny/project-hestia) | Released v1.0 self-hosted media stack covering requests, library automation, subtitles, and playback | Linux · Docker Compose · Jellyfin · REST APIs |
-| [Project Cerberus](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
-| [Project Ares](https://github.com/scott-renny/project_ares) | Virtual cyber-range design for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
+| [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
+| [Project Ares](https://github.com/scott-renny/project_ares) | Planned independent Proxmox hosts for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
 | [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
 | [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
 
