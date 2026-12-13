@@ -36,7 +36,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 ## DARKSTAR-LABS — flagship engineering program
 
-[DARKSTAR-LABS](https://scott-renny.github.io/) is my engineering portfolio. DARKSTAR SYSTEMS is the underlying infrastructure; DARKSTAR-GRC governs architecture decisions, security risks, change records and disaster recovery.
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my engineering program. Its public [portfolio](https://scott-renny.github.io/) presents the work and journal. DARKSTAR SYSTEMS is the underlying infrastructure; DARKSTAR-GRC governs architecture decisions, security risks, change records and disaster recovery.
 
 | Current initiative | Progress |
 |---|---|
