@@ -1,103 +1,60 @@
-<h1 align="center">Scott Renny</h1>
+# Scott Renny
 
-<p align="center"><strong>Infrastructure · Cybersecurity · Cloud Operations</strong></p>
+**Infrastructure · Cybersecurity · Cloud Engineering · Automation**
 
-<p align="center">My background in operations informs my hands-on work in systems administration, cybersecurity, cloud and infrastructure engineering.</p>
+I approach technical work the same way I approach operations: understand the problem, establish a baseline, make controlled changes and verify the outcome. My background in operations at Amazon informs how I troubleshoot, document decisions and improve processes.
 
-<p align="center">
-  <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
-</p>
+[Portfolio](https://scott-renny.github.io/) · [Engineering journal](https://scott-renny.github.io/journal/) · [Résumé](https://scott-renny.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/scottrenny)
 
-<p align="center">
-  <a href="https://scott-renny.github.io/certifications/"><img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
-  <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR--LABS-Engineering-8a4b20?style=flat-square"></a>
-  <img alt="Current milestone multi-cloud lab" src="https://img.shields.io/badge/Current-Multi--Cloud%20Lab-0078D4?style=flat-square">
-  <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-</p>
+[![DARKSTAR engineering portfolio](https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png)](https://scott-renny.github.io/)
 
-<p align="center">
-  <a href="https://scott-renny.github.io/"><strong>Portfolio</strong></a> ·
-  <a href="https://scott-renny.github.io/journal/"><strong>Engineering Journal</strong></a> ·
-  <a href="https://scott-renny.github.io/resume/"><strong>Résumé</strong></a> ·
-  <a href="https://www.linkedin.com/in/scottrenny"><strong>LinkedIn</strong></a>
-</p>
+## DARKSTAR-LABS
 
-## Selected engineering evidence
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my personal engineering and research program. DARKSTAR SYSTEMS is the infrastructure I build and maintain; DARKSTAR-GRC provides governance, risk and recovery oversight.
 
-- **Systems administration.** Patched and rebooted Atlas v1, then verified all 21 expected containers were running. [Maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
-- **Security operations.** Built an Active Directory lab and tested delegated workstation administration. [Identity lab record](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services)
-- **Linux infrastructure.** Installed Linux Mint with disk encryption and verified the QEMU/KVM connection. [Workstation build journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html)
+I document failures alongside successes, distinguish planned capabilities from tested results, and prefer simple, maintainable solutions. These are personal engineering projects, not claims of enterprise production experience.
 
----
+## Selected engineering work
 
-## About me
-
-In my homelab, I maintain Linux and Windows systems, set up security monitoring, and write down what I tested and what still needs work.
-
-[Credentials](https://scott-renny.github.io/certifications/) — CompTIA Security+, AWS Certified AI Practitioner, and AWS Certified Cloud Practitioner. I completed Correlation One’s Information Security Analyst program with honors.
-
-## Current work
-
-- **Historical Active Directory lab.** In [Phase 10 of my Cyber Operations Center project](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-10-identity-services), I set up a Windows Server 2025 domain and a Windows 11 client. I tested delegated workstation administration, separated everyday and admin accounts, and saved clean snapshots after configuring advanced auditing. Telemetry and detection exercises were not completed in that phase.
-- **Linux Mint workstation.** I built [DARKSTAR-MAIN-01 (Project Cerberus)](https://github.com/scott-renny/darkstar-main-01) and installed Linux Mint with disk encryption. I verified the QEMU/KVM connection and created a Timeshift snapshot. Short hardware tests, live VM networking and Floci commissioning passed; extended uptime, independent restore and final acceptance remain open. [Read the commissioning journal](https://scott-renny.github.io/journal/building-darkstar-main-01.html).
-- **Atlas v1 maintenance.** After patching and rebooting the Ubuntu server, I checked that the expected containers came back, tested DNS, and verified the storage mount guard. I’m planning to move the services and data to a new system. [Read the laptop and Atlas maintenance journal](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html).
-
-## Flagship program
-
-### [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs)
-
-My hands-on engineering program succeeds the original COC. DARKSTAR SYSTEMS is the infrastructure; DARKSTAR-GRC provides governance. The [original COC records](https://github.com/scott-renny/cyber-operations-center-engineering-program) remain historical evidence.
-
-## AI Job Search Automation Platform
-
-I built automation around finding jobs, checking eligibility, and drafting applications from verified information. Submission checks send uncertain cases to human review. [Read the public case study](https://github.com/scott-renny/ai-job-search-automation-platform).
-
-## Project Hestia
-
-I use Docker Compose and Jellyfin to run a self-hosted media stack. The project covers requests, library automation, quality settings, subtitles, and playback.
-
-[Project repository](https://github.com/scott-renny/project-hestia) · [v1.0 release](https://github.com/scott-renny/project-hestia/releases/tag/v1.0.0) · [Build journal](https://scott-renny.github.io/journal/building-project-hestia.html)
-
----
-
-## Featured repositories
-
-| Repository | What it demonstrates | Core technologies |
-|---|---|---|
-| [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired program; historical evidence spanning infrastructure, endpoints, telemetry, recovery, identity and governance | Wazuh · Active Directory · Zeek · Docker · Linux · Windows |
-| [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
-| [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
-| [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
-| [NET-WATCH](https://github.com/scott-renny/netwatch) | Device discovery and profile-based DNS access schedules | Python · Flask · Pi-hole · Nmap · Wazuh |
-| [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
-| [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Completed AWS starter series, authenticated help desk and local AWS/Azure/GCP/OCI storage lifecycle tests | AWS · Cognito · Lambda · DynamoDB · SNS |
-| [Project Hestia](https://github.com/scott-renny/project-hestia) | Released v1.0 self-hosted media stack covering requests, library automation, subtitles, and playback | Linux · Docker Compose · Jellyfin · REST APIs |
-| [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
-| [Project Ares](https://github.com/scott-renny/darkstar-ares) | Planned independent Proxmox hosts for isolated security and detection labs | Virtualization · Kali · Active Directory · Wazuh |
-| [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
-| [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
-
-## Portfolio snapshot
-
-| Area | Current evidence |
+| Project | Evidence and scope |
 |---|---|
-| Cloud engineering | Cognito-authenticated serverless ticket intake, scoped workload permissions, DynamoDB persistence, SNS email, EC2 IMDSv2 and teardown validation |
-| Security operations | Wazuh endpoint monitoring, alert analysis, Sysmon telemetry, MITRE ATT&CK context, malware remediation |
-| Identity security | Windows Server 2025 AD DS/DNS, OU/group design, AGDLP-style privilege assignment, separate daily/admin/Tier-0 identities, Protected Users, gMSA and advanced audit policy |
-| Infrastructure security | Hardened Ubuntu Server, Windows endpoint baselines, Docker segmentation, private HTTPS administration |
-| Network security | Tailscale/private access, Pi-hole DNS policy, UFW, device discovery, network metadata, access-control design |
-| Observability | Zeek, Prometheus, Grafana, Graylog, centralized Windows and Linux telemetry |
-| Recovery engineering | rsync and Restic backup workflows, encrypted retention, integrity checks, and a Nextcloud database restore test |
-| Automation | Python, PowerShell, Bash, systemd, scheduled jobs, REST APIs, GitHub workflows |
-| AI-assisted automation | Eligibility filters, drafts from verified applicant information, and human review for uncertain submissions |
-| Engineering governance | Architecture decisions, risk registers, change records, and evidence handling |
+| [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Encrypted Linux workstation; restricted SSH, hardware stress tests, VM networking and local cloud commissioning verified. Final acceptance open. |
+| [Cloud Engineering Portfolio](https://github.com/scott-renny/cloud-engineering-portfolio) | Live AWS exercises and authenticated serverless help desk; local AWS, Azure, GCP and OCI storage lifecycle and persistence tests. |
+| [Project Hermes](https://github.com/scott-renny/project-hermes) | Windows provisioning and recovery framework; recorded v1.0.1 release with 381 passing automated tests. |
+| [DARKSTAR-USB-01](https://github.com/scott-renny/darkstar-usb-01) | Offline IT diagnostics, guided PowerShell workflows and recovery documentation; physical acceptance continues. |
+| [DARKSTAR-USB-02](https://github.com/scott-renny/darkstar-usb-02) | DFIR workflows, case logging and evidence handoff; 128 recorded local tests, scoped runtime acceptance. |
+| [AI Job Search Automation](https://github.com/scott-renny/ai-job-search-automation-platform) | Public case study of grounded drafting, deterministic eligibility checks and human review. |
 
-### More projects and lab notes
+## Technical capabilities
 
-- **Infrastructure:** [Project Atlas](https://github.com/scott-renny/project-atlas), [Pi-hole DNS Infrastructure](https://github.com/scott-renny/pihole-dns-infrastructure), [Home Lab Network Security](https://github.com/scott-renny/home-lab-network-security), [Backup Lab](https://github.com/scott-renny/backup-lab)
-- **Security labs:** [Project Ares](https://github.com/scott-renny/darkstar-ares), [Project Apollo](https://github.com/scott-renny/project-apollo), [HomeSOC](https://github.com/scott-renny/homesoc), [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
-- **Automation and earlier work:** [Project Daedalus](https://github.com/scott-renny/project-daedalus), [Legacy Project Archive](https://github.com/scott-renny/legacy-project-archive)
+| Discipline | Documented experience |
+|---|---|
+| Systems administration | Linux, Windows, Docker Compose, QEMU/KVM, patching and troubleshooting |
+| Security operations | Wazuh, endpoint telemetry, alert analysis, MITRE ATT&CK context |
+| Identity and network security | Active Directory, delegated administration, SSH, private access, DNS policy and firewall controls |
+| Cloud engineering | AWS Cognito, Lambda, DynamoDB, SNS; local multi-cloud emulation |
+| Automation | PowerShell, Python, Bash, REST APIs, systemd and GitHub workflows |
+| Recovery and governance | Restic, rsync, restore validation, change records, risk assessment and evidence handling |
 
-[Browse all repositories](https://github.com/scott-renny?tab=repositories)
+## Current engineering journal
+
+- [Building a multi-cloud lab without running up a cloud bill](https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html)
+- [DARKSTAR-MAIN-01: beyond the build](https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html)
+- [Maintaining DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html)
+
+## Credentials
+
+- CompTIA Security+
+- AWS Certified AI Practitioner
+- AWS Certified Cloud Practitioner
+- Correlation One Information Security Analyst program — completed with honors
+
+[View credentials](https://scott-renny.github.io/certifications/)
+
+## Additional projects and historical evidence
+
+[Atlas](https://github.com/scott-renny/project-atlas) · [Hestia](https://github.com/scott-renny/project-hestia) · [Daedalus](https://github.com/scott-renny/project-daedalus) · [NET-WATCH](https://github.com/scott-renny/netwatch) · [DARKSTAR-ARES (planned)](https://github.com/scott-renny/darkstar-ares) · [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
+
+The original [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its historical identity, monitoring and infrastructure records remain available alongside my [earlier engineering projects](https://github.com/scott-renny/legacy-project-archive).
+
+[Browse all public repositories](https://github.com/scott-renny?tab=repositories)
