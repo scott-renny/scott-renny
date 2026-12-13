@@ -48,7 +48,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 | [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
 | DARKSTAR-HOST-01 | Planned consolidated household media and private-cloud host. |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application in development. |
-| [NET-WATCH](https://github.com/scott-renny/netwatch) | Modernization and redeployment planned; replacement name pending. |
+| [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) | Successor to NET-WATCH; modernization and redeployment planned. |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned isolated two-host Proxmox security lab; deployment deferred until training and Network+ are complete. |
 
 The original [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its validated identity lab, monitoring, infrastructure and recovery records remain available.
@@ -70,7 +70,7 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
 | [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
-| [NET-WATCH](https://github.com/scott-renny/netwatch) | Historical device discovery and profile-based DNS access schedules; modernization required before redeployment | Python · Flask · Pi-hole · Nmap · Wazuh |
+| [NET-WATCH](https://github.com/scott-renny/netwatch) | Historical device discovery and profile-based DNS access schedules; superseded by DARKSTAR-NOSTROMO | Python · Flask · Pi-hole · Nmap · Wazuh |
 | [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | AWS serverless help desk and local multi-cloud emulator validation | AWS · Azure · GCP · OCI · Floci |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure; custom movie, series and TV viewing application in development | Linux · Docker Compose · Jellyfin · REST APIs |
