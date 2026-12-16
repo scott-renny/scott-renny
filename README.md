@@ -44,6 +44,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 |---|---|
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux Mint workstation; encrypted storage, restricted SSH and virtualization verified. Commissioning remains open. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
+| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; read-only PowerShell audit authored, validation pending. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
 | [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
 | DARKSTAR-HOST-01 | Planned consolidated household media and private-cloud host. |
