@@ -110,3 +110,7 @@ Evidence includes historical validated exercises and current engineering work; i
 - **Automation and earlier work:** [Project Daedalus](https://github.com/scott-renny/project-daedalus), [Legacy Project Archive](https://github.com/scott-renny/legacy-project-archive)
 
 [Browse all repositories](https://github.com/scott-renny?tab=repositories)
+
+## Current learning direction
+
+[Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
