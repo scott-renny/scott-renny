@@ -60,6 +60,8 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 - [DARKSTAR-MAIN-01: Beyond the Build](https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html) — SSH access and denial tests, disk passphrase verification and remaining commissioning work.
 - [Maintaining DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) — updates, troubleshooting and service verification.
 
+- [Beyond the Connection](https://scott-renny.github.io/journal/beyond-the-connection.html) — recruitment verification and investigative closure.
+
 [Read the full engineering journal](https://scott-renny.github.io/journal/)
 
 ---
@@ -68,6 +70,7 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 
 | Repository | What it demonstrates | Core technologies |
 |---|---|---|
+| [OSINT Investigations](https://github.com/scott-renny/osint-investigations) | Real-world recruitment verification, behavioural analysis and risk assessment; case closed, fraud unconfirmed | OSINT · Evidence handling · Zero Trust |
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
 | [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
