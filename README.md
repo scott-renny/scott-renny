@@ -44,7 +44,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 |---|---|
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux Mint workstation; encrypted storage, restricted SSH and virtualization verified. Commissioning remains open. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
-| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; read-only PowerShell audit authored, validation pending. |
+| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; December 18 scoped tooling, Docker and Wazuh overlay alert delivery verified. Read-only audit script and formal recovery acceptance pending. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
 | [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
 | DARKSTAR-HOST-01 | Planned consolidated household media and private-cloud host. |
@@ -80,7 +80,7 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure; custom movie, series and TV viewing application in development | Linux · Docker Compose · Jellyfin · REST APIs |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned two-host isolated Proxmox cyber range; deployment deferred until training and Network+ are complete | Virtualization · Kali · Active Directory · Wazuh |
-| [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Self-hosted automation and intelligence workflows with explicit governance | n8n · APIs · JSON · Automation |
+| [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Active n8n automation and intelligence workflows; Kestra Core OSS recommended for future greenfield orchestration | n8n · APIs · JSON · Automation |
 | [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
 
 ## Portfolio snapshot
@@ -120,3 +120,5 @@ Evidence includes historical validated exercises and current engineering work; i
 [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
 
 Planned learning integration: [AI-assisted security operations](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) combines synthetic alert triage, deterministic automation, local model evaluation and human approval under existing lab IDs. No implementation or live SOC capability claimed.
+
+December 18: [LT-01 endpoint engineering](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records scoped maintenance and end-to-end security telemetry validation. [AUTO-01 platform assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) is planning-only; [AI-assisted SOC](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) will report to BISHOP (owner-led development, no repository or deployed integration). Existing n8n remains operational until deliberate retirement.
