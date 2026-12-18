@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '23 8 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-activity.yml'
+      - 'scripts/refresh_activity.py'
 permissions:
   contents: write
 concurrency:
@@ -16,11 +21,18 @@ jobs:
       - uses: actions/checkout@v4
       - name: Refresh from public GitHub calendar
         run: python3 scripts/refresh_activity.py
-      - name: Commit verified chart
+      - name: Check out generated chart branch
+        uses: actions/checkout@v4
+        with:
+          ref: generated/activity-chart
+          path: .chart-publish
+      - name: Publish verified chart
         run: |
+          cp assets/darkstar-activity.svg .chart-publish/assets/darkstar-activity.svg
+          cd .chart-publish
           git diff --quiet -- assets/darkstar-activity.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/darkstar-activity.svg
           git commit -m "Refresh public contribution chart"
-          git push
+          git push origin HEAD:refs/heads/generated/activity-chart
