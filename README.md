@@ -106,9 +106,9 @@ Evidence includes historical validated exercises and current engineering work; i
 
 ## GitHub activity
 
-*Public GitHub contribution calendar. The chart shows the last successful data date; daily refresh is configured.*
+*Public GitHub contribution calendar. The chart shows the last successful data date and is refreshed daily on a dedicated generated-data branch.*
 
-[![GitHub contribution chart — last verified snapshot date shown in chart](assets/darkstar-activity.svg)](https://github.com/scott-renny?tab=overview)
+[![GitHub contribution chart — last verified snapshot date shown in chart](https://raw.githubusercontent.com/scott-renny/scott-renny/refs/heads/generated/activity-chart/assets/darkstar-activity.svg)](https://github.com/scott-renny?tab=overview)
 
 ### More projects and lab notes
 
