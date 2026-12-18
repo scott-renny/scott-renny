@@ -1,8 +1,8 @@
 <h1 align="center">Scott Renny</h1>
 
-<p align="center"><strong>Infrastructure · Cybersecurity · Cloud Engineering · Automation</strong></p>
+<p align="center"><strong>Cybersecurity GRC &amp; Technology Risk · Cloud Security · Infrastructure Engineering · Automation</strong></p>
 
-<p align="center">Building, securing and maintaining infrastructure through hands-on engineering projects, with documented troubleshooting, validation and lessons learned.</p>
+<p align="center">Applying governance, risk management and security assurance to hands-on infrastructure, cloud and automation projects, with documented decisions, validation and lessons learned.</p>
 
 <p align="center">
   <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
@@ -12,8 +12,8 @@
   <a href="https://scott-renny.github.io/certifications/"><img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=flat-square"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR-LABS-F0AD4E?style=flat-square"></a>
-  <img alt="Current milestone workstation commissioning" src="https://img.shields.io/badge/Current-Workstation%20Commissioning-0078D4?style=flat-square">
+  <a href="https://github.com/scott-renny/darkstar-labs"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR-LABS-F0AD4E?style=flat-square"></a>
+  <a href="https://scott-renny.github.io/governance/"><img alt="GRC and Technology Risk" src="https://img.shields.io/badge/Focus-GRC%20%26%20Technology%20Risk-0078D4?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
@@ -28,7 +28,9 @@
 
 ## About me
 
-My background in operations at Amazon shapes how I approach troubleshooting, process improvement and accountability. Outside work, I build and maintain Linux and Windows infrastructure, develop automation and test security controls. I document failures, fixes and verification alongside successful builds.
+My background in operations at Amazon shapes how I approach risk, process improvement, accountability and troubleshooting. My career focus is cybersecurity governance, risk and compliance (GRC) and technology risk, with cloud security and infrastructure engineering as technical differentiators.
+
+Through DARKSTAR SYSTEMS, I apply governance to practical engineering decisions: assessing risk, mapping controls, documenting changes, reviewing evidence and planning recovery. I also build and maintain Linux and Windows infrastructure, develop automation and test security controls. I distinguish documented plans from verified outcomes; formal compliance is not claimed.
 
 **Certifications:** CompTIA Security+ · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner.
 
@@ -36,17 +38,17 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 ---
 
-## DARKSTAR-LABS — flagship engineering program
+## DARKSTAR SYSTEMS — governance and engineering program
 
 [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my centralized engineering curriculum and lab evidence index; implementations and operational engineering records live in their owning system repositories. Its public [portfolio](https://scott-renny.github.io/) presents the work and journal. DARKSTAR SYSTEMS is the underlying infrastructure; DARKSTAR-GRC governs architecture decisions, security risks, change records and disaster recovery.
 
 | Current initiative | Progress |
 |---|---|
+| [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Active governance work: asset inventory, risk assessment, NIST CSF 2.0 and CIS Controls v8.1 IG1 control mapping, change assurance, evidence review and disaster recovery planning. Documentation baseline established; operational assurance, backup implementation and restoration validation remain open. |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux Mint workstation; encrypted storage, restricted SSH and virtualization verified. Commissioning remains open. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
 | [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; December 18 scoped tooling, Docker and Wazuh overlay alert delivery verified. Read-only audit script validated in standard and elevated sessions; formal recovery acceptance pending. LT-01 succeeds historical Hermes; all 212 migrated files matched the original pinned source. Fresh isolated Windows CI: [382 passed](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218), 0 failed/skipped; no live endpoint changes. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
-| [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery design direction documented; independent workstation backup implementation and restoration acceptance remain open. |
 | DARKSTAR-HOST-01 | Planned Ubuntu Server 26.04.1 LTS bare-metal host for all shared homelab services and the centralized SOC/security. Not deployed. |
 | DARKSTAR-AUTO-01 | Planned dedicated Debian 13 minimal bare-metal orchestration host with Kestra Core OSS. Private repository foundation exists; runtime deployment pending. |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application in development. |
@@ -57,21 +59,22 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 
 ## Recent engineering journal
 
+- [Maintaining DARKSTAR-LT-01 and Validating Security Telemetry](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html) — scoped endpoint maintenance and verified private-overlay alert delivery.
+- [Planning for Disaster Recovery Before Investing in Backup Infrastructure](https://scott-renny.github.io/journal/planning-disaster-recovery-before-backups.html) — recovery objectives, risk, cost constraints and design decisions before implementation.
 - [Building a Multi-Cloud Lab Without Running Up a Cloud Bill](https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html) — local cloud services, access restrictions and persistence testing.
 - [DARKSTAR-MAIN-01: Beyond the Build](https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html) — SSH access and denial tests, disk passphrase verification and remaining commissioning work.
 - [Maintaining DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) — updates, troubleshooting and service verification.
-
 - [Beyond the Connection](https://scott-renny.github.io/journal/beyond-the-connection.html) — recruitment verification and investigative closure.
 
 [Read the full engineering journal](https://scott-renny.github.io/journal/)
 
 ---
 
-## Featured repositories
+## Featured projects and repositories
 
-| Repository | What it demonstrates | Core technologies |
+| Project or repository | What it demonstrates | Core technologies |
 |---|---|---|
-| [OSINT Investigations](https://github.com/scott-renny/osint-investigations) | Real-world recruitment verification, behavioural analysis and risk assessment; case closed, fraud unconfirmed | OSINT · Evidence handling · Zero Trust |
+| [OSINT Investigations — public case study](https://scott-renny.github.io/journal/beyond-the-connection.html) | Real-world recruitment verification, behavioural analysis and risk assessment; case closed, fraud unconfirmed | OSINT · Evidence handling · Zero Trust |
 | [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Job screening, application drafting from verified information, submission checks, and human review for uncertain cases | Python · Claude/Groq · Playwright · systemd |
 | [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
@@ -90,16 +93,16 @@ Evidence includes historical validated exercises and current engineering work; i
 
 | Area | Current evidence |
 |---|---|
+| GRC and technology risk | [Governance methodology](https://scott-renny.github.io/governance/), NIST CSF 2.0 and CIS Controls, risk assessments, control mapping, change records, evidence handling and disaster recovery planning; formal assurance remains in progress |
 | Cloud engineering | Local AWS, Azure, GCP and OCI storage validation; Cognito-authenticated serverless ticket intake, scoped workload permissions, DynamoDB persistence, SNS email, EC2 IMDSv2 and teardown validation |
 | Security operations | Wazuh endpoint monitoring, alert analysis, Sysmon telemetry, MITRE ATT&CK context, malware remediation |
 | Identity security | Windows Server 2025 AD DS/DNS, OU/group design, AGDLP-style privilege assignment, separate daily/admin/Tier-0 identities, Protected Users, gMSA and advanced audit policy |
 | Infrastructure security | Hardened Ubuntu Server, Windows endpoint baselines, Docker segmentation, private HTTPS administration |
 | Network security | Tailscale/private access (NetBird migration planned), historical Pi-hole DNS policy, UFW, device discovery and access-control design |
 | Observability | Zeek, Prometheus, Grafana, Graylog, centralized Windows and Linux telemetry |
-| Recovery engineering | rsync and Restic backup workflows, encrypted retention, integrity checks, and a Nextcloud database restore test |
+| Recovery engineering | Historical rsync and Restic backup workflows, encrypted retention, integrity checks and a Nextcloud database restore test; current disaster recovery design is documented, implementation and restoration acceptance remain open |
 | Automation | Python, PowerShell, Bash, systemd, scheduled jobs, REST APIs, GitHub workflows |
 | AI-assisted automation | Eligibility filters, drafts from verified applicant information, and human review for uncertain submissions |
-| Engineering governance | Architecture decisions, risk registers, change records, evidence handling and disaster recovery planning |
 
 ## GitHub activity
 
@@ -118,8 +121,10 @@ Evidence includes historical validated exercises and current engineering work; i
 
 ## Current learning direction
 
+My primary career direction is cybersecurity GRC and technology risk, supported by cloud security and infrastructure engineering. I plan to deepen my knowledge of ISO 27001 implementation, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty while completing my existing IT, networking and Azure AI training. I am working toward GRC engineering, continuous compliance and security automation; these are learning goals, not earned credentials or implemented capabilities.
+
 [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize the centralized curriculum for practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
 
 Planned learning integration: [AI-assisted security operations](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) combines synthetic alert triage, deterministic automation, local model evaluation and human approval under existing lab IDs. No implementation or live SOC capability claimed.
 
-December 18: [LT-01 endpoint engineering](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records scoped maintenance and end-to-end security telemetry validation and succeeds the retired standalone Hermes initiative. [AUTO-01 platform assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) led to the planned Debian 13 minimal bare-metal / Kestra Core OSS platform; its private repository foundation and earlier offline test evidence exist, but actual hardware and runtime acceptance remain pending. Daedalus and n8n are retired as active choices; physical shutdown unverified. HOST-01 is the planned Ubuntu Server 26.04.1 LTS bare-metal homelab and centralized SOC host. Its proposed [AI-assisted SOC](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) will report advisory summaries to BISHOP (owner-led development; no deployed interface assumed).
+Current priorities: [LT-01 endpoint assurance](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md), workstation commissioning and recovery planning. [AUTO-01 platform assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) documents planned Kestra orchestration; deployment and runtime acceptance are pending. HOST-01 and its proposed AI-assisted SOC are also planned, not deployed. The SOC plan includes advisory reporting to BISHOP, which is in owner-led development; no deployed interface is assumed.
