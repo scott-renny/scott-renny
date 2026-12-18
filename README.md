@@ -118,3 +118,5 @@ Evidence includes historical validated exercises and current engineering work; i
 ## Current learning direction
 
 [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
+
+Planned learning integration: [AI-assisted security operations](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) combines synthetic alert triage, deterministic automation, local model evaluation and human approval under existing lab IDs. No implementation or live SOC capability claimed.
