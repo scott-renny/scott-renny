@@ -38,16 +38,17 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 ## DARKSTAR-LABS — flagship engineering program
 
-[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my engineering program. Its public [portfolio](https://scott-renny.github.io/) presents the work and journal. DARKSTAR SYSTEMS is the underlying infrastructure; DARKSTAR-GRC governs architecture decisions, security risks, change records and disaster recovery.
+[DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) is my centralized engineering curriculum and lab evidence index; implementations and operational engineering records live in their owning system repositories. Its public [portfolio](https://scott-renny.github.io/) presents the work and journal. DARKSTAR SYSTEMS is the underlying infrastructure; DARKSTAR-GRC governs architecture decisions, security risks, change records and disaster recovery.
 
 | Current initiative | Progress |
 |---|---|
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux Mint workstation; encrypted storage, restricted SSH and virtualization verified. Commissioning remains open. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
-| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; December 18 scoped tooling, Docker and Wazuh overlay alert delivery verified. Read-only audit script and formal recovery acceptance pending. |
+| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; December 18 scoped tooling, Docker and Wazuh overlay alert delivery verified. Read-only audit script validated in standard and elevated sessions; formal recovery acceptance pending. LT-01 is the Windows framework successor to historical Hermes; migration acceptance is separate. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
 | [DARKSTAR-GRC methodology](https://scott-renny.github.io/governance/) | Disaster recovery planning and governance in progress; independent workstation recovery backups await the recovery strategy. |
-| DARKSTAR-HOST-01 | Planned consolidated shared homelab hosting, including media, private cloud, centralized SOC and security services. |
+| DARKSTAR-HOST-01 | Planned Ubuntu Server 26.04.1 LTS bare-metal host for all shared homelab services and the centralized SOC/security. Not deployed. |
+| DARKSTAR-AUTO-01 | Planned dedicated Debian 13 minimal bare-metal orchestration host with Kestra Core OSS. Private repository foundation exists; runtime deployment pending. |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application in development. |
 | [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) | Successor to NET-WATCH; modernization and redeployment planned. |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned isolated two-host Proxmox security lab; deployment deferred until training and Network+ are complete. |
@@ -75,12 +76,12 @@ The original [Cyber Operations Center Engineering Program](https://github.com/sc
 | [DARKSTAR-USB-01 Technician Toolkit](https://github.com/scott-renny/darkstar-usb-01) | Project-authored Windows diagnostics, guided sessions, safe report cleanup, complete offline playbook and verified rollback; physical acceptance continues | PowerShell · Windows · Ventoy · UCU |
 | [DARKSTAR-USB-02 DFIR Toolkit](https://github.com/scott-renny/darkstar-usb-02) | Guided acquired-evidence playbooks, case logging/handoff, harmless practice and controlled generated-log retention; 128 local tests and latest update read-back verified, runtime acceptance scoped | Python · PowerShell · DFIR · Evidence handling |
 | [NET-WATCH](https://github.com/scott-renny/netwatch) | Historical device discovery and profile-based DNS access schedules; superseded by DARKSTAR-NOSTROMO | Python · Flask · Pi-hole · Nmap · Wazuh |
-| [Project Hermes](https://github.com/scott-renny/project-hermes) | Stable v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance, validated by 381 automated tests | PowerShell · Pester · Windows Security |
+| [Project Hermes](https://github.com/scott-renny/project-hermes) | Historical v1.0.1 release — repeatable Windows provisioning, validation, backup, restoration, and maintenance; 381 tests passed at that historical checkpoint. Standalone initiative retired December 18; [LT-01](https://github.com/scott-renny/darkstar-lt-01) is the framework successor. Fresh migration acceptance is separate. | PowerShell · Pester · Windows Security |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | AWS serverless help desk and local multi-cloud emulator validation | AWS · Azure · GCP · OCI · Floci |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure; custom movie, series and TV viewing application in development | Linux · Docker Compose · Jellyfin · REST APIs |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | DARKSTAR-MAIN-01 runs Linux Mint with disk encryption and is still in commissioning | Linux Mint · Cinnamon · AppArmor · UFW |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned two-host isolated Proxmox cyber range; deployment deferred until training and Network+ are complete | Virtualization · Kali · Active Directory · Wazuh |
-| [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Active n8n automation and intelligence workflows; Kestra Core OSS recommended for future greenfield orchestration | n8n · APIs · JSON · Automation |
+| [Project Daedalus](https://github.com/scott-renny/project-daedalus) | Historical n8n automation and intelligence workflows. Project and platform retired as active choices December 18; physical shutdown unverified. AUTO-01/Kestra Core OSS is the planned successor. | n8n · APIs · JSON · Automation |
 | [Security+ Trainer](https://github.com/scott-renny/secplus-trainer) | Browser-based study tools, exercises, and mock examinations | HTML · CSS · JavaScript · Security+ |
 
 ## Portfolio snapshot
@@ -111,14 +112,14 @@ Evidence includes historical validated exercises and current engineering work; i
 - **Infrastructure:** [Project Atlas](https://github.com/scott-renny/project-atlas), [Pi-hole DNS Infrastructure](https://github.com/scott-renny/pihole-dns-infrastructure), [Home Lab Network Security](https://github.com/scott-renny/home-lab-network-security), [Backup Lab](https://github.com/scott-renny/backup-lab)
 - **Historical program:** [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) — preserved security operations and identity engineering evidence.
 - **Security labs:** [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares), [Project Apollo](https://github.com/scott-renny/project-apollo), [HomeSOC](https://github.com/scott-renny/homesoc), [Security+ Trainer](https://github.com/scott-renny/secplus-trainer)
-- **Automation and earlier work:** [Project Daedalus](https://github.com/scott-renny/project-daedalus), [Legacy Project Archive](https://github.com/scott-renny/legacy-project-archive)
+- **Historical automation and earlier work:** [Project Daedalus](https://github.com/scott-renny/project-daedalus), [Legacy Project Archive](https://github.com/scott-renny/legacy-project-archive)
 
 [Browse all repositories](https://github.com/scott-renny?tab=repositories)
 
 ## Current learning direction
 
-[Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
+[Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize the centralized curriculum for practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
 
 Planned learning integration: [AI-assisted security operations](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) combines synthetic alert triage, deterministic automation, local model evaluation and human approval under existing lab IDs. No implementation or live SOC capability claimed.
 
-December 18: [LT-01 endpoint engineering](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records scoped maintenance and end-to-end security telemetry validation. [AUTO-01 platform assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) and private successor repository foundation established; offline tests passed; hardware not acquired, runtime not deployed; [AI-assisted SOC](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) will report to BISHOP (owner-led development, no repository or deployed integration). Existing n8n remains operational until deliberate retirement.
+December 18: [LT-01 endpoint engineering](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/baseline.md) records scoped maintenance and end-to-end security telemetry validation and succeeds the retired standalone Hermes initiative. [AUTO-01 platform assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) led to the planned Debian 13 minimal bare-metal / Kestra Core OSS platform; its private repository foundation and earlier offline test evidence exist, but actual hardware and runtime acceptance remain pending. Daedalus and n8n are retired as active choices; physical shutdown unverified. HOST-01 is the planned Ubuntu Server 26.04.1 LTS bare-metal homelab and centralized SOC host. Its proposed [AI-assisted SOC](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) will report advisory summaries to BISHOP (owner-led development; no deployed interface assumed).
