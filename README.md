@@ -1,8 +1,8 @@
 <h1 align="center">Scott Renny</h1>
 
-<p align="center"><strong>Cybersecurity GRC &amp; Technology Risk · Cloud Security · Infrastructure Engineering · Automation</strong></p>
+<p align="center"><strong>Cybersecurity &amp; Infrastructure Engineering · GRC &amp; Technology Risk · Cloud Security · Automation</strong></p>
 
-<p align="center">Applying governance, risk management and security assurance to hands-on infrastructure, cloud and automation projects, with documented decisions, validation and lessons learned.</p>
+<p align="center">Building and securing infrastructure, cloud systems and automation while applying governance, risk management and security assurance, with documented decisions, validation and lessons learned.</p>
 
 <p align="center">
   <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
@@ -13,7 +13,7 @@
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
   <a href="https://github.com/scott-renny/darkstar-labs"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR-LABS-F0AD4E?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/governance/"><img alt="GRC and Technology Risk" src="https://img.shields.io/badge/Focus-GRC%20%26%20Technology%20Risk-0078D4?style=flat-square"></a>
+  <a href="https://scott-renny.github.io/"><img alt="Engineering and GRC" src="https://img.shields.io/badge/Focus-Engineering%20%26%20GRC-0078D4?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
@@ -28,9 +28,9 @@
 
 ## About me
 
-My background in operations at Amazon shapes how I approach risk, process improvement, accountability and troubleshooting. My career focus is cybersecurity governance, risk and compliance (GRC) and technology risk, with cloud security and infrastructure engineering as technical differentiators.
+My background in operations at Amazon shapes how I approach risk, process improvement, accountability and troubleshooting. My career focus combines cybersecurity and infrastructure engineering, cloud security, and governance, risk and compliance (GRC) and technology risk.
 
-Through DARKSTAR SYSTEMS, I apply governance to practical engineering decisions: assessing risk, mapping controls, documenting changes, reviewing evidence and planning recovery. I also build and maintain Linux and Windows infrastructure, develop automation and test security controls. I distinguish documented plans from verified outcomes; formal compliance is not claimed.
+Through DARKSTAR SYSTEMS, I build and maintain Linux and Windows infrastructure, develop automation and test security controls while assessing risk, mapping controls, documenting changes, reviewing evidence and planning recovery. I distinguish documented plans from verified outcomes; formal compliance is not claimed.
 
 **Certifications:** CompTIA Security+ · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner.
 
@@ -121,7 +121,7 @@ Evidence includes historical validated exercises and current engineering work; i
 
 ## Current learning direction
 
-My primary career direction is cybersecurity GRC and technology risk, supported by cloud security and infrastructure engineering. I plan to deepen my knowledge of ISO 27001 implementation, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty while completing my existing IT, networking and Azure AI training. I am working toward GRC engineering, continuous compliance and security automation; these are learning goals, not earned credentials or implemented capabilities.
+I am working toward both cybersecurity and infrastructure engineering and cybersecurity GRC and technology risk, including cloud security. I plan to deepen my knowledge of ISO 27001 implementation, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty while completing my existing IT, networking and Azure AI training. I am working toward GRC engineering, continuous compliance and security automation; these are learning goals, not earned credentials or implemented capabilities.
 
 [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) organize the centralized curriculum for practical infrastructure, security and multi-cloud learning. Terraform and certification-aligned exercises are planned; existing verified evidence above is unchanged.
 
