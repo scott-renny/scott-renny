@@ -49,6 +49,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Local AWS, Azure, GCP and OCI emulators commissioned; restricted laptop access and storage persistence verified. |
 | [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering; December 18 scoped tooling, Docker and Wazuh overlay alert delivery verified. Read-only audit script validated in standard and elevated sessions; formal recovery acceptance pending. LT-01 succeeds historical Hermes; all 212 migrated files matched the original pinned source. Fresh isolated Windows CI: [382 passed](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218), 0 failed/skipped; no live endpoint changes. |
 | [DARKSTAR-LT-01 and Atlas v1](https://scott-renny.github.io/journal/maintaining-darkstar-laptop-and-atlas.html) | Windows laptop and Ubuntu server maintenance, package upgrades and service validation. |
+| [Atlas v1](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-wired-network-and-storage-recovery-2026-12-19.md) | December 19 wired Ethernet primary, Wi-Fi fallback and passive Suricata capture verified; recovered external storage and legacy media services, reclaimed ~213 GiB. Independent recovery and successor migration remain open. |
 | DARKSTAR-HOST-01 | Planned Ubuntu Server 26.04.1 LTS bare-metal host for all shared homelab services and the centralized SOC/security. Not deployed. |
 | DARKSTAR-AUTO-01 | Planned dedicated Debian 13 minimal bare-metal orchestration host with Kestra Core OSS. Private repository foundation exists; runtime deployment pending. |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application in development. |
@@ -58,6 +59,8 @@ I completed Correlation One’s Information Security Analyst program with honors
 The original [Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program) is retired as an active program. Its validated identity lab, monitoring, infrastructure and recovery records remain available.
 
 ## Recent engineering journal
+
+- [Atlas v1: A Network Upgrade Turned Into a Storage Recovery](https://scott-renny.github.io/journal/atlas-wired-network-and-storage-recovery.html) — rollback-protected networking, offline ext4 recovery, hardlink-aware cleanup and passive IDS restoration.
 
 - [Maintaining DARKSTAR-LT-01 and Validating Security Telemetry](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html) — scoped endpoint maintenance and verified private-overlay alert delivery.
 - [Planning for Disaster Recovery Before Investing in Backup Infrastructure](https://scott-renny.github.io/journal/planning-disaster-recovery-before-backups.html) — recovery objectives, risk, cost constraints and design decisions before implementation.
