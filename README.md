@@ -1,8 +1,8 @@
 <h1 align="center">Scott Renny</h1>
 
-<p align="center"><strong>Cybersecurity GRC &amp; Technology Risk · Cloud Security · Infrastructure Engineering · Automation</strong></p>
+<p align="center"><strong>Cybersecurity &amp; Infrastructure Engineering · GRC &amp; Technology Risk · Cloud Security · Automation</strong></p>
 
-<p align="center">Applying governance, risk management and security assurance to hands-on infrastructure, cloud and automation projects, with documented decisions, validation and lessons learned.</p>
+<p align="center">Building and securing infrastructure, cloud systems and automation while applying governance, risk management and security assurance, with documented decisions, validation and lessons learned.</p>
 
 <p align="center">
   <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
@@ -13,7 +13,7 @@
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
   <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
   <a href="https://github.com/scott-renny/darkstar-labs"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR-LABS-F0AD4E?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/governance/"><img alt="GRC and Technology Risk" src="https://img.shields.io/badge/Focus-GRC%20%26%20Technology%20Risk-0078D4?style=flat-square"></a>
+  <a href="https://scott-renny.github.io/"><img alt="Engineering and GRC" src="https://img.shields.io/badge/Focus-Engineering%20%26%20GRC-0078D4?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
@@ -28,7 +28,7 @@
 
 ## About me
 
-My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. My career focus is cybersecurity governance, risk and compliance (GRC) and technology risk, supported by hands-on cloud security, infrastructure engineering and automation.
+My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. My career focus combines cybersecurity and infrastructure engineering, cloud security, automation, and governance, risk and compliance (GRC) and technology risk.
 
 Through DARKSTAR SYSTEMS, I assess risks, map controls, document changes and validate technical outcomes across Linux and Windows infrastructure. I distinguish tested outcomes from planned capabilities and do not claim formal compliance.
 
@@ -78,7 +78,7 @@ Atlas v1 remains operational production infrastructure. MAIN-01 and LT-01 are op
 
 **Earned:** CompTIA Security+ · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner.
 
-**Current development:** IT, networking and Azure AI training, followed by ISO 27001, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty learning objectives. My longer-term direction is GRC engineering, continuous compliance and security automation.
+**Current development:** IT, networking and Azure AI training, followed by ISO 27001, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty learning objectives. My longer-term direction combines infrastructure and security engineering with GRC engineering, continuous compliance and security automation.
 
 [Credentials and education](https://scott-renny.github.io/certifications/)
 
