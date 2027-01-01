@@ -38,6 +38,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 | Outcome | Evidence and scope |
 |---|---|
+| 17/17 stopped-state sandbox readiness checks | [Pre-production engineering sandbox](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus): live dual-stack validation, tested automatic shutdown on runtime deviations, unchanged captured production firewall; supervised trusted workloads only, recovery gates open. |
 | 93.28% observed central IDS telemetry reduction | [Atlas v1 Suricata acceptance](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-suricata8-2026-12-26.md): controlled detection and scoped maintenance recovery. |
 | 382 passing Windows CI tests | [LT-01 isolated CI run](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218): zero failed or skipped tests; no live endpoint changes. |
 | 1,042.916 GiB net logical storage reduction | [Atlas v1 capacity optimization](https://github.com/scott-renny/project-atlas/blob/main/docs/evidence/atlas-v1-storage-optimization-2026-12-24.md): comparable logical measurements, not a physical capacity claim. |
@@ -67,6 +68,9 @@ Atlas v1 remains operational production infrastructure. MAIN-01 and LT-01 are op
 [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Governance methodology](https://scott-renny.github.io/governance/) · [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md)
 
 ## Recent engineering journal
+
+- [Building a Pre-Production Engineering Sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html)
+- [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html)
 
 - [MAIN-01: Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/main-01-passive-ids-production-acceptance.html)
 - [Atlas v1: Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/atlas-suricata8-production-acceptance.html)
