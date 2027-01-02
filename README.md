@@ -72,7 +72,7 @@ legacy server remains operational production infrastructure. primary Linux works
 - [Building a Pre-Production Engineering Sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html)
 - [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html)
 
-- [primary Linux workstation: Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/main-01-passive-ids-production-acceptance.html)
+- [primary Linux workstation: Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/)
 - [legacy server: Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/)
 - [Modernizing Production Infrastructure Without Replacing It](https://scott-renny.github.io/journal/atlas-production-maintenance.html)
 
