@@ -28,7 +28,7 @@
 
 ## About me
 
-My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. My career focus is engineering, governance, risk and compliance (GRC), and risk management, with hands-on work in cybersecurity, infrastructure, cloud security and automation.
+My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. My primary career focus is cybersecurity GRC and technology risk, supported by hands-on infrastructure engineering, cloud security and automation.
 
 Through DARKSTAR SYSTEMS, I assess risks, map controls, document changes and validate technical outcomes across Linux and Windows infrastructure. I distinguish tested outcomes from planned capabilities and do not claim formal compliance.
 
@@ -51,9 +51,9 @@ I completed Correlation One’s Information Security Analyst program with honors
 |---|---|
 | [Governance and technology risk](https://scott-renny.github.io/governance/) | NIST CSF 2.0 and CIS Controls v8.1 IG1 mapping, risk assessment, change assurance, evidence review and recovery planning. |
 | [IT technical case studies](https://github.com/scott-renny/it-technical-case-studies) | Centralized practical IT portfolio for troubleshooting, hardware, commissioning, OS migration and asset repurposing. |
-| primary Linux workstation | Linux workstation engineering, encryption, restricted access, security telemetry and infrastructure tooling. |
+| Linux workstation engineering | Encryption, restricted access, security telemetry and infrastructure tooling. |
 | Windows endpoint | Windows endpoint engineering, PowerShell automation, CI testing and centralized security telemetry. |
-| [Project Atlas](https://scott-renny.github.io/journal/) | Production infrastructure maintenance, monitoring, firewall remediation and capacity management. |
+| [Legacy infrastructure operations](https://scott-renny.github.io/journal/) | Production maintenance, monitoring, firewall remediation, troubleshooting and capacity management. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Serverless AWS engineering and local AWS, Azure, GCP and OCI emulator validation. |
 | [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Centralized engineering curriculum and lab evidence index. |
 | [Technician toolkit](https://github.com/scott-renny/darkstar-usb-01) · [DFIR toolkit](https://github.com/scott-renny/darkstar-usb-02) | Diagnostics, guided investigation, evidence handling and scoped testing. |
@@ -63,7 +63,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 DARKSTAR SYSTEMS is my hands-on infrastructure and security engineering program. Governance guides architecture, operational risk, change management and recovery decisions. System repositories hold the authoritative implementation and acceptance records.
 
-legacy server remains operational production infrastructure. primary Linux workstation and Windows endpoint are operational with ongoing assurance work. planned shared-services host, planned automation host and ARES remain planned initiatives, not deployed capabilities. Independent recovery implementation and restoration acceptance remain open.
+Legacy infrastructure remains in production pending accepted replacement. The Linux engineering workstation and Windows endpoint are operational with ongoing assurance work. The shared-services and automation platforms, and the isolated cybersecurity range, remain planned initiatives rather than deployed capabilities. Independent recovery implementation and restoration acceptance remain open.
 
 [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Governance methodology](https://scott-renny.github.io/governance/) · [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md)
 
