@@ -1,99 +1,95 @@
-<h1 align="center">Scott Renny</h1>
+<div align="center">
 
-<p align="center"><strong>Engineering, GRC and Risk Management · Cybersecurity · Cloud Security · Automation</strong></p>
+# Scott Renny
 
-<p align="center">Building and securing infrastructure, cloud systems and automation while applying governance, risk management and security assurance, with documented decisions, validation and lessons learned.</p>
+**Engineering, GRC and Risk Management**
 
-<p align="center">
-  <a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="720" alt="DARKSTAR portfolio artwork"></a>
-</p>
+Cybersecurity GRC & Technology Risk · Cloud Security · Infrastructure Engineering
 
-<p align="center">
-  <a href="https://scott-renny.github.io/certifications/"><img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B-EA1D2C?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white"></a>
-  <a href="https://scott-renny.github.io/certifications/"><img alt="AWS Certified Cloud Practitioner" src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=flat-square"></a>
-  <a href="https://github.com/scott-renny/darkstar-labs"><img alt="DARKSTAR-LABS" src="https://img.shields.io/badge/DARKSTAR-LABS-F0AD4E?style=flat-square"></a>
-  <a href="https://scott-renny.github.io/"><img alt="Engineering, GRC and Risk Management" src="https://img.shields.io/badge/Focus-Engineering%2C%20GRC%20and%20Risk%20Management-0078D4?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/scottrenny"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-</p>
+[Portfolio](https://scott-renny.github.io/) · [Governance](https://scott-renny.github.io/governance/) · [Engineering Journal](https://scott-renny.github.io/journal/) · [Engineering Dashboard](https://scott-renny.github.io/dashboard/) · [Résumé](https://scott-renny.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/scottrenny)
 
-<p align="center">
-  <a href="https://scott-renny.github.io/"><strong>Portfolio</strong></a> ·
-  <a href="https://scott-renny.github.io/dashboard/"><strong>Engineering Dashboard</strong></a> ·
-  <a href="https://scott-renny.github.io/governance/"><strong>Governance</strong></a> ·
-  <a href="https://scott-renny.github.io/journal/"><strong>Engineering Journal</strong></a> ·
-  <a href="https://scott-renny.github.io/resume/"><strong>Résumé</strong></a> ·
-  <a href="https://www.linkedin.com/in/scottrenny"><strong>LinkedIn</strong></a>
-</p>
+[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-334155?style=flat-square)](https://scott-renny.github.io/certifications/)
+[![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-334155?style=flat-square)](https://scott-renny.github.io/certifications/)
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-334155?style=flat-square)](https://scott-renny.github.io/certifications/)
 
-## About me
+</div>
 
-My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. My primary career focus is cybersecurity GRC and technology risk, supported by hands-on infrastructure engineering, cloud security and automation.
+---
 
-Through DARKSTAR SYSTEMS, I assess risks, map controls, document changes and validate technical outcomes across Linux and Windows infrastructure. I distinguish tested outcomes from planned capabilities and do not claim formal compliance.
+## About
 
-I completed Correlation One’s Information Security Analyst program with honors and am continuing my IT, networking and Azure AI training. [Credentials and education](https://scott-renny.github.io/certifications/)
+My background in Amazon operations shapes how I approach risk, accountability, troubleshooting and process improvement. I am pursuing cybersecurity GRC and technology risk, supported by practical infrastructure engineering, cloud security and automation.
 
-## Selected engineering outcomes
+Through **DARKSTAR SYSTEMS**, I build and secure infrastructure, assess risks, map controls and validate changes against documented acceptance criteria. My work records decisions, failures, corrective actions and the limits of the evidence—not just successful outcomes.
 
-| Outcome | Evidence and scope |
-|---|---|
-| 17/17 stopped-state sandbox readiness checks | [Pre-production engineering sandbox](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md): live dual-stack validation, tested automatic shutdown on runtime deviations, unchanged captured production firewall; supervised trusted workloads only, recovery gates open. |
-| 93.28% observed central IDS telemetry reduction | [Legacy server IDS validation](https://scott-renny.github.io/journal/legacy-server-suricata8-production-acceptance.html): measured event-volume change across comparable observation windows; traffic was not normalized. Controlled detection and scoped maintenance recovery. |
-| 382 passing Windows CI tests | Windows endpoint: zero failed or skipped tests; no live endpoint changes. |
-| 1,042.916 GiB net logical storage reduction | [Production infrastructure maintenance](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html): comparable logical measurements, not a physical capacity claim. |
-| Three-system SIEM migration acceptance | [Wazuh 5 migration](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html): scoped cross-platform sensor and antivirus validation. |
-| Selective intrusion prevention | [Scoped security hardening](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html): one controlled prevention event matched centrally, benign controls passed and the scoped prevention policy survived a controlled reboot; not general network IPS. |
-| End-to-end workstation IDS detection | [Passive IDS acceptance](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html): three exact local and central detections with attribution. Subsequent selective prevention and controlled reboot were validated separately. |
+## Selected results
 
-## Featured portfolio
+| Recorded result | Engineering evidence |
+| :--- | :--- |
+| **382 passing tests** | [Windows PowerShell framework](https://github.com/scott-renny/darkstar-lt-01/blob/main/docs/hermes-transition.md) — isolated regression; zero failures or skips, 15 valid module manifests. No live endpoint change implied. |
+| **17/17 readiness checks** | [Pre-production virtualization sandbox](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md) — scoped isolation and runtime-response validation for supervised, trusted workloads. |
+| **20/20 cloud lab checks** | [Multi-cloud engineering](https://github.com/scott-renny/darkstar-clouds) — storage lifecycle, persistence and recovery checks across four local cloud emulators; not live-provider equivalence. |
+| **93.28% telemetry reduction** | [IDS production acceptance](https://scott-renny.github.io/journal/legacy-server-suricata8-production-acceptance.html) — observed central event-volume change across comparable windows; traffic was not normalized. |
 
-| Workstream | What it demonstrates |
-|---|---|
-| [Governance and technology risk](https://scott-renny.github.io/governance/) | NIST CSF 2.0 and CIS Controls v8.1 IG1 mapping, risk assessment, change assurance, evidence review and recovery planning. |
-| [IT support and engineering case studies](https://scott-renny.github.io/journal/) | Public technical narratives covering troubleshooting, hardware diagnostics, commissioning, OS migration and asset repurposing; supporting private case records are retained separately. |
-| Linux workstation engineering | Encryption, restricted access, security telemetry and infrastructure tooling. |
-| Windows endpoint | Windows endpoint engineering, PowerShell automation, CI testing and centralized security telemetry. |
-| [Legacy infrastructure operations](https://scott-renny.github.io/journal/) | Production maintenance, monitoring, firewall remediation, troubleshooting and capacity management. |
-| [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Serverless AWS engineering and local AWS, Azure, GCP and OCI emulator validation. |
-| [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Centralized engineering curriculum and lab evidence index. |
-| [Technician toolkit](https://github.com/scott-renny/darkstar-usb-01) · [DFIR toolkit](https://github.com/scott-renny/darkstar-usb-02) | Diagnostics, guided investigation, evidence handling and scoped testing. |
-| [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Public documentation showcase of a private automation platform; synthetic demo and recorded test limitations, not reproducible production source. |
-| [OSINT case study](https://scott-renny.github.io/journal/beyond-the-connection.html) | Recruitment verification and risk assessment; case closed, fraud unconfirmed. |
+Additional evidence: [three-system SIEM migration](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html) · [controlled detection and prevention validation](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html) · [end-to-end passive IDS detection](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html) · [1,042.916 GiB net logical storage reduction](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html) (not physical capacity).
+
+## Explore my work
+
+| Workstream | What you will find |
+| :--- | :--- |
+| **[Governance & technology risk](https://scott-renny.github.io/governance/)** | NIST CSF 2.0 and CIS Controls v8.1 IG1 mapping, risk assessment, change assurance, evidence review and recovery planning. |
+| **[Security & infrastructure engineering](https://github.com/scott-renny/darkstar-labs)** | Linux and Windows security engineering, monitoring, virtualization, isolated labs and operational validation. |
+| **[Cloud security & engineering](https://github.com/scott-renny/darkstar-clouds)** | Live AWS project evidence, local AWS/Azure/GCP/OCI labs, cost-aware design and infrastructure automation learning. |
+| **[Technical case studies](https://scott-renny.github.io/journal/)** | Troubleshooting, hardware diagnostics, commissioning, OS migration, security remediation and technical lessons learned. |
+| **[IT technician toolkit](https://github.com/scott-renny/darkstar-usb-01) · [DFIR toolkit](https://github.com/scott-renny/darkstar-usb-02)** | Diagnostics, guided investigation, evidence integrity, recovery workflows and scoped testing. |
+| **[AI-assisted automation](https://github.com/scott-renny/ai-job-search-automation-platform)** | Public documentation showcase of a private production platform, with human-controlled submission, a synthetic demo and documented limitations. |
+
+[OSINT and recruitment verification case study](https://scott-renny.github.io/journal/beyond-the-connection.html) — closed investigation; fraud unconfirmed.
 
 ## DARKSTAR SYSTEMS
 
-DARKSTAR SYSTEMS is my hands-on infrastructure and security engineering program. Governance guides architecture, operational risk, change management and recovery decisions. System repositories hold the authoritative implementation and acceptance records.
+My practical engineering program brings infrastructure, security, automation and governance together. I use FOSS-first architecture, least privilege, documented change control and evidence-based acceptance.
 
-Legacy infrastructure remains in production pending accepted replacement. The Linux engineering workstation and Windows endpoint are operational with ongoing assurance work. The shared-services and automation platforms, and the isolated cybersecurity range, remain planned initiatives rather than deployed capabilities. Independent recovery implementation and restoration acceptance remain open.
+**Operational:** existing Linux and Windows systems, with ongoing assurance work and legacy production infrastructure maintained until replacement acceptance.
 
-[Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Governance methodology](https://scott-renny.github.io/governance/) · [Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md)
+**Planned:** shared services, additional automation and an isolated cybersecurity range.
 
-## Recent engineering journal
+Independent backup restoration remains unverified. Component tests do not establish production-wide control effectiveness or formal compliance.
 
-- [I Thought This Computer Was Finished. It Wasn't.](https://scott-renny.github.io/journal/bringing-an-old-desktop-back-to-life.html) — BIOS access and Windows boot restored; hardware checks and Linux migration remain open.
-- [Building a Pre-Production Engineering Sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html)
-- [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html)
+[Engineering workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) · [Architecture & lab evidence](https://github.com/scott-renny/darkstar-labs) · [Risk and governance](https://scott-renny.github.io/governance/)
 
-- [Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html)
-- [Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/legacy-server-suricata8-production-acceptance.html)
-- [Modernizing Production Infrastructure Without Replacing It](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html)
+<p align="center"><a href="https://scott-renny.github.io/"><img src="https://scott-renny.github.io/assets/darkstar/f46f3ed4dfae1a800ed3.png" width="420" alt="DARKSTAR portfolio artwork"></a></p>
+
+## From the engineering journal
+
+- [I Thought This Computer Was Finished. It Wasn't.](https://scott-renny.github.io/journal/bringing-an-old-desktop-back-to-life.html) — hardware troubleshooting and Windows boot recovery; Linux migration remains open.
+- [Building a Pre-Production Engineering Sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — host-side containment, testing and remaining acceptance gates.
+- [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html) — controlled detection and prevention validation.
 
 [Read the full engineering journal](https://scott-renny.github.io/journal/)
 
-## Certifications and professional development
+## Professional development
 
 **Earned:** CompTIA Security+ · AWS Certified AI Practitioner · AWS Certified Cloud Practitioner.
 
-**Current development:** IT, networking and Azure AI training, followed by ISO 27001, ISC2 CGRC, AWS Solutions Architect – Associate and AWS Security – Specialty learning objectives. My longer-term direction combines infrastructure and security engineering with GRC engineering, continuous compliance and security automation.
+**Education:** Correlation One Information Security Analyst program (honors); continuing IT, networking and Azure AI training.
+
+**Learning objectives:** ISO 27001 · ISC2 CGRC · AWS Solutions Architect – Associate · AWS Security – Specialty.
 
 [Credentials and education](https://scott-renny.github.io/certifications/)
 
-## Historical engineering evidence
+<details>
+<summary><strong>Earlier engineering projects and historical evidence</strong></summary>
 
-Earlier work remains available for its documented outcomes, rather than as a representation of current production capabilities. The original [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program), [Project Hermes](https://github.com/scott-renny/project-hermes), [NET-WATCH](https://github.com/scott-renny/netwatch) and [Project Daedalus](https://github.com/scott-renny/project-daedalus) are historical initiatives. Their successors and retirement evidence are documented separately.
+Earlier work is preserved for its documented technical outcomes, not as a representation of current deployed capabilities.
 
-[Legacy project archive](https://github.com/scott-renny/legacy-project-archive) · [Browse all repositories](https://github.com/scott-renny?tab=repositories)
+- [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) — predecessor to DARKSTAR SYSTEMS.
+- [Project Hermes](https://github.com/scott-renny/project-hermes) — retired Windows framework; successor engineering maintained separately.
+- [NET-WATCH](https://github.com/scott-renny/netwatch) — historical network visibility and DNS policy platform, preceding DARKSTAR-NOSTROMO.
+- [Project Daedalus](https://github.com/scott-renny/project-daedalus) — retired automation planning project.
+- [Legacy project archive](https://github.com/scott-renny/legacy-project-archive) · [Browse all repositories](https://github.com/scott-renny?tab=repositories).
+
+</details>
 
 ## GitHub activity
 
