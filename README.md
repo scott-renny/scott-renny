@@ -38,12 +38,12 @@ I completed Correlation One’s Information Security Analyst program with honors
 
 | Outcome | Evidence and scope |
 |---|---|
-| 17/17 stopped-state sandbox readiness checks | [Pre-production engineering sandbox](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus): live dual-stack validation, tested automatic shutdown on runtime deviations, unchanged captured production firewall; supervised trusted workloads only, recovery gates open. |
-| 93.28% observed central IDS telemetry reduction | legacy server: controlled detection and scoped maintenance recovery. |
+| 17/17 stopped-state sandbox readiness checks | [Pre-production engineering sandbox](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md): live dual-stack validation, tested automatic shutdown on runtime deviations, unchanged captured production firewall; supervised trusted workloads only, recovery gates open. |
+| 93.28% observed central IDS telemetry reduction | [Legacy server IDS validation](https://scott-renny.github.io/journal/legacy-server-suricata8-production-acceptance.html): measured event-volume change across comparable observation windows; traffic was not normalized. Controlled detection and scoped maintenance recovery. |
 | 382 passing Windows CI tests | Windows endpoint: zero failed or skipped tests; no live endpoint changes. |
-| 1,042.916 GiB net logical storage reduction | legacy server: comparable logical measurements, not a physical capacity claim. |
+| 1,042.916 GiB net logical storage reduction | [Production infrastructure maintenance](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html): comparable logical measurements, not a physical capacity claim. |
 | Three-system SIEM migration acceptance | [Wazuh 5 migration](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html): scoped cross-platform sensor and antivirus validation. |
-| End-to-end workstation IDS detection | primary Linux workstation: three exact local and central detections with attribution; reboot persistence and IPS acceptance remain open. |
+| End-to-end workstation IDS detection | [Passive IDS acceptance](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html): three exact local and central detections with attribution; reboot persistence and IPS acceptance remain open. |
 
 ## Featured portfolio
 
@@ -57,6 +57,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Serverless AWS engineering and local AWS, Azure, GCP and OCI emulator validation. |
 | [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Centralized engineering curriculum and lab evidence index. |
 | [Technician toolkit](https://github.com/scott-renny/darkstar-usb-01) · [DFIR toolkit](https://github.com/scott-renny/darkstar-usb-02) | Diagnostics, guided investigation, evidence handling and scoped testing. |
+| [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) | Public documentation showcase of a private automation platform; synthetic demo and recorded test limitations, not reproducible production source. |
 | [OSINT case study](https://scott-renny.github.io/journal/beyond-the-connection.html) | Recruitment verification and risk assessment; case closed, fraud unconfirmed. |
 
 ## DARKSTAR SYSTEMS
@@ -69,12 +70,13 @@ Legacy infrastructure remains in production pending accepted replacement. The Li
 
 ## Recent engineering journal
 
+- [I Thought This Computer Was Finished. It Wasn't.](https://scott-renny.github.io/journal/bringing-an-old-desktop-back-to-life.html) — BIOS access and Windows boot restored; hardware checks and Linux migration remain open.
 - [Building a Pre-Production Engineering Sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html)
 - [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html)
 
-- [primary Linux workstation: Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/)
-- [legacy server: Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/)
-- [Modernizing Production Infrastructure Without Replacing It](https://scott-renny.github.io/journal/atlas-production-maintenance.html)
+- [Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html)
+- [Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/legacy-server-suricata8-production-acceptance.html)
+- [Modernizing Production Infrastructure Without Replacing It](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html)
 
 [Read the full engineering journal](https://scott-renny.github.io/journal/)
 
@@ -88,7 +90,7 @@ Legacy infrastructure remains in production pending accepted replacement. The Li
 
 ## Historical engineering evidence
 
-Earlier work remains available for its documented outcomes, rather than as a representation of current production capabilities. The original [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program), [Project Hermes](https://github.com/scott-renny/project-hermes), [NET-WATCH](https://github.com/scott-renny/netwatch), [Project Daedalus](https://github.com/scott-renny/project-daedalus) and [AI Job Search Automation Platform](https://github.com/scott-renny/ai-job-search-automation-platform) are historical initiatives. Their successors and retirement evidence are documented separately.
+Earlier work remains available for its documented outcomes, rather than as a representation of current production capabilities. The original [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program), [Project Hermes](https://github.com/scott-renny/project-hermes), [NET-WATCH](https://github.com/scott-renny/netwatch) and [Project Daedalus](https://github.com/scott-renny/project-daedalus) are historical initiatives. Their successors and retirement evidence are documented separately.
 
 [Legacy project archive](https://github.com/scott-renny/legacy-project-archive) · [Browse all repositories](https://github.com/scott-renny?tab=repositories)
 
