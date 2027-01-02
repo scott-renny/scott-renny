@@ -43,7 +43,8 @@ I completed Correlation One’s Information Security Analyst program with honors
 | 382 passing Windows CI tests | Windows endpoint: zero failed or skipped tests; no live endpoint changes. |
 | 1,042.916 GiB net logical storage reduction | [Production infrastructure maintenance](https://scott-renny.github.io/journal/legacy-server-production-maintenance.html): comparable logical measurements, not a physical capacity claim. |
 | Three-system SIEM migration acceptance | [Wazuh 5 migration](https://scott-renny.github.io/journal/wazuh5-production-acceptance.html): scoped cross-platform sensor and antivirus validation. |
-| End-to-end workstation IDS detection | [Passive IDS acceptance](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html): three exact local and central detections with attribution; reboot persistence and IPS acceptance remain open. |
+| Selective intrusion prevention | [Scoped security hardening](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html): one controlled prevention event matched centrally, benign controls passed and the scoped prevention policy survived a controlled reboot; not general network IPS. |
+| End-to-end workstation IDS detection | [Passive IDS acceptance](https://scott-renny.github.io/journal/linux-workstation-passive-ids-acceptance.html): three exact local and central detections with attribution. Subsequent selective prevention and controlled reboot were validated separately. |
 
 ## Featured portfolio
 
