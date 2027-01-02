@@ -53,7 +53,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 | [IT technical case studies](https://github.com/scott-renny/it-technical-case-studies) | Centralized practical IT portfolio for troubleshooting, hardware, commissioning, OS migration and asset repurposing. |
 | primary Linux workstation | Linux workstation engineering, encryption, restricted access, security telemetry and infrastructure tooling. |
 | Windows endpoint | Windows endpoint engineering, PowerShell automation, CI testing and centralized security telemetry. |
-| [Project Atlas](https://scott-renny.github.io/journal/atlas-suricata8-production-acceptance.html) | Production infrastructure maintenance, monitoring, firewall remediation and capacity management. |
+| [Project Atlas](https://scott-renny.github.io/journal/) | Production infrastructure maintenance, monitoring, firewall remediation and capacity management. |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Serverless AWS engineering and local AWS, Azure, GCP and OCI emulator validation. |
 | [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Centralized engineering curriculum and lab evidence index. |
 | [Technician toolkit](https://github.com/scott-renny/darkstar-usb-01) · [DFIR toolkit](https://github.com/scott-renny/darkstar-usb-02) | Diagnostics, guided investigation, evidence handling and scoped testing. |
@@ -73,7 +73,7 @@ legacy server remains operational production infrastructure. primary Linux works
 - [Security Hardening: Proving the Controls, Not Just Installing Them](https://scott-renny.github.io/journal/scoped-security-hardening-and-validation.html)
 
 - [primary Linux workstation: Proving Passive IDS Detection End to End](https://scott-renny.github.io/journal/main-01-passive-ids-production-acceptance.html)
-- [legacy server: Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/atlas-suricata8-production-acceptance.html)
+- [legacy server: Cutting IDS Telemetry Without Losing Detection](https://scott-renny.github.io/journal/)
 - [Modernizing Production Infrastructure Without Replacing It](https://scott-renny.github.io/journal/atlas-production-maintenance.html)
 
 [Read the full engineering journal](https://scott-renny.github.io/journal/)
