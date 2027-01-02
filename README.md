@@ -50,7 +50,7 @@ I completed Correlation One’s Information Security Analyst program with honors
 | Workstream | What it demonstrates |
 |---|---|
 | [Governance and technology risk](https://scott-renny.github.io/governance/) | NIST CSF 2.0 and CIS Controls v8.1 IG1 mapping, risk assessment, change assurance, evidence review and recovery planning. |
-| [IT technical case studies](https://github.com/scott-renny/it-technical-case-studies) | Centralized practical IT portfolio for troubleshooting, hardware, commissioning, OS migration and asset repurposing. |
+| [IT support and engineering case studies](https://scott-renny.github.io/journal/) | Public technical narratives covering troubleshooting, hardware diagnostics, commissioning, OS migration and asset repurposing; supporting private case records are retained separately. |
 | Linux workstation engineering | Encryption, restricted access, security telemetry and infrastructure tooling. |
 | Windows endpoint | Windows endpoint engineering, PowerShell automation, CI testing and centralized security telemetry. |
 | [Legacy infrastructure operations](https://scott-renny.github.io/journal/) | Production maintenance, monitoring, firewall remediation, troubleshooting and capacity management. |
